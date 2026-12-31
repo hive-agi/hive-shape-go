@@ -1,0 +1,23 @@
+{:blank-line-between-paragraphs
+ "func F() {\n\tfirst()\n\n\tsecond()\n}",
+ :branch-labelled "goto done",
+ :composite-inline "[]string{\"a\", \"b\"}",
+ :composite-multiline "[]string{\n\t\"a\",\n\t\"b\",\n}",
+ :defer "defer f.Close()",
+ :deref-indexed "(*p)[0]",
+ :for-bare "for {\n\tbreak\n}",
+ :for-cond-only "for ok {\n\tcontinue\n}",
+ :for-three-clause "for i := 0; i < 10; i++ {\n\tuse(x)\n}",
+ :go-stmt "go worker(x)",
+ :inc-dec "x--",
+ :index "xs[3]",
+ :range-bare "for range xs {\n\ttick()\n}",
+ :range-key-value "for i, v := range xs {\n\tuse(v)\n}",
+ :slice-both "xs[1:4]",
+ :slice-open "xs[:]",
+ :slice-three "xs[0:2:8]",
+ :sum-selected "(a + b).Field",
+ :switch
+ "switch kind {\ncase A, B:\n\treturn 1\ndefault:\n\treturn 0\n}",
+ :type-assert "x.(*Foo)",
+ :type-expr-in-make "make([]byte, 0)"}

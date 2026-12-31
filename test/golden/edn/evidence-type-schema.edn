@@ -1,0 +1,13 @@
+{:bool :boolean,
+ :byte [:int {:min 0}],
+ :error nil,
+ :float :double,
+ :int :int,
+ :int64 :int,
+ :map nil,
+ :padded :int,
+ :pointer nil,
+ :slice-of-int [:vector :int],
+ :slice-of-unmapped nil,
+ :string :string,
+ :uint [:int {:min 0}]}

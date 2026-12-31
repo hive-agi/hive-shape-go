@@ -1,0 +1,12 @@
+/target
+/.cpcache
+/local.deps.edn
+.nrepl-port
+
+# clj-kondo keeps its cache and imported configs here; only config.edn is ours.
+/.clj-kondo/.cache
+/.clj-kondo/imports
+/.lsp
+
+# Rolling release: version = 0.{minor}.{git-count}. A stray local `bump` writes
+# ./VERSION and would silently flip this lib to PINNED mode -- keep it untracked.

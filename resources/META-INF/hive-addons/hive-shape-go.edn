@@ -1,0 +1,11 @@
+{:addon/id           "hive.shape.go"
+ :addon/kind         :addon
+ :addon/type         :native
+ :addon/init-ns      "hive-shape-go.go-init"
+ :addon/init-fn      "addon-ctor"
+ :addon/dependencies #{"hive.shape"}
+ :addon/requires-capabilities #{:shape/lang-tiers}
+ :addon/capabilities #{:shape/lang-tier :health-reporting}
+ :addon/description  "The Go language tier: form vocabulary, malli value objects and a gofmt-verified renderer, registered into hive-shape's tier registry, sourced from hive-shape-go"
+ :addon/maturity :beta
+ :addon/trust-class :foss}

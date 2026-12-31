@@ -1,0 +1,7 @@
+{:project-id "hive-shape-go"
+ :parent "hive"
+ :description "The Go half of the shape substrate: Go-as-data. Form vocabulary, malli value objects, and a renderer whose oracle is gofmt. Leaf lib: depends on hive-shape, never on hive-carto."
+ :language :clojure
+ :type :library
+ :tags ["hive-shape" "go" "polyglot" "emit" "codegen" "leaf-lib"]
+ :carto {:source-roots ["dev" "resources" "src" "test"]}}
