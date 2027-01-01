@@ -1,5 +1,14 @@
 # hive-shape-go
 
+<!-- hive-badges -->
+
+[![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-shape-go.svg)](https://clojars.org/io.github.hive-agi/hive-shape-go)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-shape-go)](https://cljdoc.org/d/io.github.hive-agi/hive-shape-go/CURRENT)
+[![CI](https://github.com/hive-agi/hive-shape-go/actions/workflows/staging-gate.yml/badge.svg)](https://github.com/hive-agi/hive-shape-go/actions/workflows/staging-gate.yml)
+[![License: MIT + No Capture License 1.1](https://img.shields.io/badge/License-MITNC--1.1-blue.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
+<!-- /hive-badges -->
+
 The Go half of the shape substrate: **Go-as-data**. A form vocabulary, malli
 value objects for every node, and a renderer whose oracle is `gofmt`.
 
